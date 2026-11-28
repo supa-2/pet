@@ -1,0 +1,16 @@
+{
+  "name": "pet",
+  "version": "1.0.0",
+  "description": "Windows 上的 Electron 和原生 JavaScript 桌宠。先做透明窗口，再做点击打开聊天窗和本地固定回复。",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
